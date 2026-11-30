@@ -1,0 +1,5 @@
+Titulo: Guerra e Paz
+Autor: Liev Tolstoi
+Ano: 1869
+Genero: Classico Russo
+Descricao: Durante as guerras napoleonicas e a invasao da Russia em 1812, o romance acompanha a trajetoria de diversas familias aristocraticas russas. Entre bailes na corte, duelos, amores e violentas batalhas de cavalaria com espada e canhao, os personagens buscam sentido na historia.

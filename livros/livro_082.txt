@@ -1,0 +1,5 @@
+Titulo: O Pequeno Principe
+Autor: Antoine de Saint-Exupery
+Ano: 1943
+Genero: Fabula Filosofica
+Descricao: Um piloto cujo aviao sofre uma pane no deserto do Saara conhece um pequeno principe vindo de um asteroide distante. Por meio de relatos sobre sua rosa, uma raposa e os habitantes peculiares de outros planetas, o menino revela licoes poeticas sobre amizade, amor e responsabilidade.

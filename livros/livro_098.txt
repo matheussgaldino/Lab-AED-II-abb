@@ -1,0 +1,5 @@
+Titulo: Meditacoes
+Autor: Marco Aurelio
+Ano: 180
+Genero: Filosofia Estoica
+Descricao: Conjunto de reflexoes pessoais escritas pelo imperador romano Marco Aurelio durante campanhas militares nas fronteiras do imperio. A obra reune principios do estoicismo sobre autocontrole, razao, serenidade diante das adversidades, dever civico e aceitacao da natureza.

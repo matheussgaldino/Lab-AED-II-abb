@@ -1,0 +1,5 @@
+Titulo: Um Estudo em Vermelho
+Autor: Arthur Conan Doyle
+Ano: 1887
+Genero: Romance Policial
+Descricao: Recem-chegado a Londres apos servir na guerra do Afeganistao, o doutor John Watson passa a dividir um apartamento na Baker Street com o excentrico detetive Sherlock Holmes. Juntos, eles investigam um assassinato misterioso em uma casa abandonada usando deducao logica e ciencia forense.

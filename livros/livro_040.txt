@@ -1,0 +1,5 @@
+Titulo: O Jogo do Exterminador
+Autor: Orson Scott Card
+Ano: 1985
+Genero: Ficcao Cientifica
+Descricao: Para defender a Terra de uma nova invasao de insetos alienigenas, criancas superdotadas sao recrutadas para treinar em uma estacao espacial militar. O jovem Ender Wiggin destaca-se em simulacoes taticas de gravidade zero enquanto carrega o peso de ser a ultima esperanca da humanidade.

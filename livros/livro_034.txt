@@ -1,0 +1,5 @@
+Titulo: 2001: Uma Odisseia no Espaco
+Autor: Arthur C. Clarke
+Ano: 1968
+Genero: Ficcao Cientifica
+Descricao: Apos a descoberta de um misterioso monolito negro enterrado na Lua, a nave espacial Discovery One parte em uma missao rumo a Saturno. Durante a viagem, o supercomputador de bordo HAL 9000 apresenta um comportamento letal e coloca a tripulacao em perigo.

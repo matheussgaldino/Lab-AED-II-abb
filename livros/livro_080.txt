@@ -1,0 +1,5 @@
+Titulo: Os Irmaos Karamazov
+Autor: Fiodor Dostoievski
+Ano: 1880
+Genero: Classico Russo
+Descricao: A historia da familia Karamazov gira em torno do conflito entre o pai dissoluto Fiodor e seus tres filhos de temperamentos opostos: o impulsivo Dmitri, o intelectual Ivan e o religioso Aliocha. O assassinato do patriarca desencadeia um julgamento dramatico e profundos debates sobre fe e livre-arbitrio.

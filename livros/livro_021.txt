@@ -1,0 +1,5 @@
+Titulo: O Conde de Monte Cristo
+Autor: Alexandre Dumas
+Ano: 1844
+Genero: Aventura Historica
+Descricao: Traido por amigos invejosos e preso injustamente por quatorze anos no Castelo de If, o marinheiro Edmond Dantes escapa e encontra um fabuloso tesouro escondido em uma ilha. Assumindo a identidade do misterioso Conde de Monte Cristo, ele retorna a Paris para executar uma vinganca meticulosa.

@@ -1,0 +1,5 @@
+Titulo: O Nome da Rosa
+Autor: Umberto Eco
+Ano: 1980
+Genero: Misterio Historico
+Descricao: Em 1327, o frade franciscano Guilherme de Baskerville e seu novico Adso chegam a uma abadia beneditina isolada nas montanhas da Italia para investigar uma serie de mortes misteriosas. Usando logica e observacao, eles desvendam segredos escondidos em um labirinto de livros proibidos.

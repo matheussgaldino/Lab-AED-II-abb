@@ -1,0 +1,5 @@
+Titulo: Laranja Mecanica
+Autor: Anthony Burgess
+Ano: 1962
+Genero: Distopia
+Descricao: Em uma cidade futurista tomada pela violencia juvenil, o jovem Alex lidera uma gangue dedicada a roubos, agressoes e musica classica. Capturado pela policia, ele aceita passar por um tratamento experimental de condicionamento psicologico que elimina sua capacidade de escolher entre o bem e o mal.

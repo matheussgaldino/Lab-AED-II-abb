@@ -1,0 +1,5 @@
+Titulo: Admiravel Mundo Novo
+Autor: Aldous Huxley
+Ano: 1932
+Genero: Distopia
+Descricao: Em uma sociedade futurista estabilizada pela engenharia genetica, condicionamento psicologico e pela droga soma, o sofrimento e as paixoes profundas foram eliminados. A chegada de um jovem criado fora do sistema civilizado expoe as contradicoes desse mundo artificialmente feliz.

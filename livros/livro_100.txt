@@ -1,0 +1,5 @@
+Titulo: Algoritmos: Teoria e Pratica
+Autor: Thomas H. Cormen
+Ano: 1990
+Genero: Ciencia da Computacao
+Descricao: Obra de referencia mundial em ciencia da computacao que aborda o projeto e a analise formal de algoritmos e estruturas de dados. O livro detalha complexidade assintotica, ordenacao, arvores binarias de busca, tabelas hash, grafos e programacao dinamica com rigor matematico.

@@ -1,0 +1,5 @@
+Titulo: Eu, Robo
+Autor: Isaac Asimov
+Ano: 1950
+Genero: Ficcao Cientifica
+Descricao: Em uma coletanea de contos interligados, a robopsicologa Susan Calvin relata casos envolvendo maquinas dotadas de inteligencia artificial guiadas pelas Tres Leis da Robotica. Os relatos exploram dilemas eticos, falhas logicas e a convivencia entre humanos e robos no futuro.

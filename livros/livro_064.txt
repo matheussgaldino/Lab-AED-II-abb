@@ -1,0 +1,5 @@
+Titulo: Dracula
+Autor: Bram Stoker
+Ano: 1897
+Genero: Terror Gotico
+Descricao: O jovem advogado ingles Jonathan Harker viaja de carruagem e cavalo ate um castelo remoto nas montanhas da Transilvania para fechar negocios com o enigmatico Conde Dracula. Logo ele descobre que seu anfitriao e um vampiro ancestral que planeja espalhar sua maldicao em Londres.

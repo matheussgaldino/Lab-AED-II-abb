@@ -1,0 +1,5 @@
+Titulo: O Gene Egoista
+Autor: Richard Dawkins
+Ano: 1976
+Genero: Biologia Evolutiva
+Descricao: O biologo Richard Dawkins apresenta a teoria da evolucao centrada nos genes, argumentando que os organismos funcionam como maquinas de sobrevivencia para a replicacao genetica. A obra tambem introduz o conceito de meme como unidade de transmissao cultural humana.

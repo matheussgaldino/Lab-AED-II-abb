@@ -1,0 +1,5 @@
+Titulo: O Cao dos Baskervilles
+Autor: Arthur Conan Doyle
+Ano: 1902
+Genero: Romance Policial
+Descricao: Sherlock Holmes e o doutor Watson viajam para os pantanos sombrios de Devonshire para investigar a morte de Sir Charles Baskerville. Segundo uma antiga maldicao familiar, um cao infernal gigante assombra a regiao e ameaca a vida do jovem herdeiro recem-chegado.

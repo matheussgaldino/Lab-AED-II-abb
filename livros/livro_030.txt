@@ -1,0 +1,5 @@
+Titulo: Neuromancer
+Autor: William Gibson
+Ano: 1984
+Genero: Cyberpunk
+Descricao: Case e um hacker decadente que teve seu sistema nervoso danificado e perdeu o acesso ao ciberespaco da Matrix. Contratado por um misterioso empregador, ele recebe uma nova chance para invadir sistemas corporativos protegidos por inteligencias artificiais em uma metropole futurista.

@@ -1,0 +1,5 @@
+Titulo: O Encontro com Rama
+Autor: Arthur C. Clarke
+Ano: 1973
+Genero: Ficcao Cientifica
+Descricao: No seculo XXII, uma gigantesca nave cilindrica alienigena entra no Sistema Solar e e batizada de Rama. Uma equipe de astronautas embarca no interior da estrutura silenciosa para explorar suas cidades geometricas e desvendar o proposito de seus criadores antes que ela deixe o sistema.

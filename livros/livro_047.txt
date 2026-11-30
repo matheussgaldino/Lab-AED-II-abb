@@ -1,0 +1,5 @@
+Titulo: A Revolucao dos Bichos
+Autor: George Orwell
+Ano: 1945
+Genero: Fabula Politica
+Descricao: Cansados da exploracao humana, os animais de uma fazenda expulsam o fazendeiro e estabelecem uma sociedade igualitaria baseada no animalismo. Com o tempo, os porcos liderados por Napoleao concentram o poder, manipulam as leis e instauram uma tirania tao cruel quanto a anterior.

@@ -1,0 +1,5 @@
+Titulo: Sapiens: Uma Breve Historia da Humanidade
+Autor: Yuval Noah Harari
+Ano: 2011
+Genero: Historia e Antropologia
+Descricao: A obra percorre a trajetoria do Homo sapiens desde o surgimento na Africa ha dezenas de milhares de anos ate a era moderna. Analisando as revolucoes Cognitiva, Agricola e Cientifica, o autor explica como mitos compartilhados, dinheiro, imperios e tecnologia moldaram nossa especie.

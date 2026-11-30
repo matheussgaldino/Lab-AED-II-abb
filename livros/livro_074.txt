@@ -1,0 +1,5 @@
+Titulo: A Ilha do Tesouro
+Autor: Robert Louis Stevenson
+Ano: 1883
+Genero: Aventura
+Descricao: O jovem Jim Hawkins encontra o mapa de um tesouro enterrado no bau de um velho marinheiro e embarca em uma escuna rumo a uma ilha distante. Durante a viagem pelo mar, ele descobre que grande parte da tripulacao e composta por piratas liderados pelo astuto Long John Silver.

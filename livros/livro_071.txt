@@ -1,0 +1,5 @@
+Titulo: Guerra Mundial Z
+Autor: Max Brooks
+Ano: 2006
+Genero: Terror Pos-Apocaliptico
+Descricao: Apos a humanidade sobreviver por pouco a uma pandemia global que transformou bilhoes de pessoas em zumbis, um pesquisador da ONU entrevista sobreviventes ao redor do mundo. Os depoimentos reconstroem o panico, as falhas politicas e as batalhas desesperadas pela sobrevivencia.

@@ -1,0 +1,5 @@
+Titulo: Frankenstein
+Autor: Mary Shelley
+Ano: 1818
+Genero: Terror Gotico
+Descricao: Obcecado por desvendar os segredos da vida e da morte, o jovem cientista Victor Frankenstein monta uma criatura a partir de partes de cadaveres e lhe da vida por meio da eletricidade. Horrorizado com a aparencia do ser, ele o abandona, desencadeando uma tragedia de solidao e vinganca.

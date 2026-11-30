@@ -1,0 +1,5 @@
+Titulo: A Arte da Guerra
+Autor: Sun Tzu
+Ano: -500
+Genero: Estrategia e Filosofia
+Descricao: Tratado militar chines milenar que apresenta principios fundamentais sobre estrategia, planejamento, inteligencia, terreno e lideranca em conflitos. Suas licoes sobre vencer sem lutar e conhecer o adversario tornaram-se referencia tanto na historia militar quanto na gestao moderna.

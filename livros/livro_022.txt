@@ -1,0 +1,5 @@
+Titulo: Ivanhoe
+Autor: Walter Scott
+Ano: 1819
+Genero: Ficcao Historica
+Descricao: Na Inglaterra medieval governada pelo principe Joao na ausencia do rei Ricardo Coracao de Leao, o cavaleiro deserdado Wilfred de Ivanhoe retorna das Cruzadas. Ele participa de torneios de justa a cavalo, duelos de espada e cercos a castelos ao lado de Robin Hood.

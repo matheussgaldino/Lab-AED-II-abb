@@ -1,0 +1,5 @@
+Titulo: Codigo Limpo
+Autor: Robert C. Martin
+Ano: 2008
+Genero: Engenharia de Software
+Descricao: Guia pratico para desenvolvedores de software sobre como escrever codigo legivel, modular e facil de manter. O autor apresenta principios, padroes de nomenclatura, organizacao de funcoes, tratamento de erros e refatoracao para melhorar a qualidade de sistemas computacionais.

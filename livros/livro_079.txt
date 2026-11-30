@@ -1,0 +1,5 @@
+Titulo: Crime e Castigo
+Autor: Fiodor Dostoievski
+Ano: 1866
+Genero: Classico Russo
+Descricao: Em Sao Petersburgo, o jovem estudante empobrecido Rodion Raskolnikov planeja e executa o assassinato de uma velha agiota, acreditando que individuos extraordinarios estao acima das leis morais. Apos o crime, ele e consumido pela culpa, paranoias e pelo confronto psicologico com um investigador.

@@ -1,0 +1,5 @@
+Titulo: O Principe
+Autor: Nicolau Maquiavel
+Ano: 1532
+Genero: Ciencia Politica
+Descricao: Escrito durante o Renascimento italiano, o livro analisa de forma realista como governantes conquistam, mantem e perdem o poder politico. Maquiavel examina a relacao entre virtude, fortuna, forca militar e astucia diplomatica na conducao do Estado.

@@ -1,0 +1,5 @@
+Titulo: Fahrenheit 451
+Autor: Ray Bradbury
+Ano: 1953
+Genero: Distopia
+Descricao: Em um futuro onde a leitura e proibida e o pensamento critico e reprimido, o bombeiro Guy Montag tem o trabalho de queimar livros e as casas onde sao escondidos. Apos conhecer uma jovem vizinha questionadora, ele comeca a esconder obras literarias e foge para preservar a memoria cultural.

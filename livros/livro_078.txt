@@ -1,0 +1,5 @@
+Titulo: A Volta ao Mundo em 80 Dias
+Autor: Julio Verne
+Ano: 1872
+Genero: Aventura
+Descricao: O metodico cavalheiro ingles Phileas Fogg aposta metade de sua fortuna que consegue dar a volta completa ao planeta em oitenta dias. Acompanhado de seu criado Passepartout, ele utiliza trens, navios a vapor, trenos e ate um elefante enquanto e perseguido por um detetive.

@@ -1,0 +1,5 @@
+Titulo: Conan, o Barbaro
+Autor: Robert E. Howard
+Ano: 1932
+Genero: Espada e Feiticaria
+Descricao: Nascido nas terras geladas da Cimmeria, o guerreiro Conan percorre reinos antigos da Era Hiboriana como ladrao, mercenario, pirata e rei. Com forca descomunal, um cavalo veloz e uma espada pesada, ele derrota feiticeiros malignos, serpentes gigantes e exercitos inteiros.

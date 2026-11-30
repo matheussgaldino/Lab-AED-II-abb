@@ -1,0 +1,5 @@
+Titulo: Dom Quixote
+Autor: Miguel de Cervantes
+Ano: 1605
+Genero: Classico de Aventura
+Descricao: Enlouquecido pela leitura excessiva de romances de cavalaria, o fidalgo Alonso Quixano veste uma armadura enferrujada, monta seu magro cavalo Rocinante e empunha sua lanca e espada. Acompanhado pelo fiel escudeiro Sancho Panca, ele viaja pela Espanha enfrentando moinhos de vento como se fossem gigantes.

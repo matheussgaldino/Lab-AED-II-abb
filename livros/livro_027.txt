@@ -1,0 +1,5 @@
+Titulo: Fundacao
+Autor: Isaac Asimov
+Ano: 1951
+Genero: Ficcao Cientifica
+Descricao: O matematico Hari Seldon desenvolve a psico-historia, ciencia capaz de prever o futuro de grandes populacoes, e descobre que o Imperio Galactico entrara em colapso. Para reduzir milenios de barbarie, ele cria duas Fundacoes nos extremos da galaxia para preservar o conhecimento humano.

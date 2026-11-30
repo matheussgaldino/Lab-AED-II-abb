@@ -1,0 +1,5 @@
+Titulo: O Hobbit
+Autor: J.R.R. Tolkien
+Ano: 1937
+Genero: Fantasia Epica
+Descricao: Bilbo Bolseiro deixa sua toca confortavel para acompanhar treze anoes e o mago Gandalf em uma expedicao ate a Montanha Solitaria. Durante a viagem a cavalo e a pe, Bilbo encontra trolls, goblins, aranhas gigantes, um anel misterioso e enfrenta o temivel dragao Smaug armado com uma pequena espada elfica.

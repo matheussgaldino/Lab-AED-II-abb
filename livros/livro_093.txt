@@ -1,0 +1,5 @@
+Titulo: Uma Breve Historia do Tempo
+Autor: Stephen Hawking
+Ano: 1988
+Genero: Divulgacao Cientifica
+Descricao: O fisico teorico Stephen Hawking explica de forma acessivel conceitos fundamentais da cosmologia moderna, como o Big Bang, buracos negros, relatividade geral e mecanica quantica. A obra investiga a origem do universo, a natureza do espaco-tempo e a busca por uma teoria unificada.

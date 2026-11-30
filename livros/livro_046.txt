@@ -1,0 +1,5 @@
+Titulo: 1984
+Autor: George Orwell
+Ano: 1949
+Genero: Distopia
+Descricao: Na superpotencia totalitaria da Oceania, o Partido controla cada aspecto da vida dos cidadaos sob o olhar constante do Grande Irmao. Winston Smith, funcionario do Ministerio da Verdade encarregado de reescrever a historia, inicia uma rebeliao silenciosa ao manter um diario proibido e viver um romance secreto.

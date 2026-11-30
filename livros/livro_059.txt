@@ -1,0 +1,5 @@
+Titulo: Anjos e Demonios
+Autor: Dan Brown
+Ano: 2000
+Genero: Suspense
+Descricao: Robert Langdon e chamado a Suica para analisar um simbolo gravado no peito de um fisico assassinado no laboratorio CERN. A investigacao leva ao Vaticano durante um conclave papal, onde uma antiga irmandade secreta ameaca destruir a cidade com uma amostra de antimatéria.

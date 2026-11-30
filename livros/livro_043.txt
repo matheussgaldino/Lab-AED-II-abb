@@ -1,0 +1,5 @@
+Titulo: Solaris
+Autor: Stanislaw Lem
+Ano: 1961
+Genero: Ficcao Cientifica
+Descricao: O psicologo Kris Kelvin chega a uma estacao de pesquisa que orbita o planeta Solaris, coberto por um vasto oceano vivo e inteligente. Ele descobre que a entidade planetaria materializa memorias dolorosas e pessoas do passado dos cientistas a bordo.

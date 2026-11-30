@@ -1,0 +1,5 @@
+Titulo: Cosmos
+Autor: Carl Sagan
+Ano: 1980
+Genero: Divulgacao Cientifica
+Descricao: Baseado na celebre serie televisiva, o astronomo Carl Sagan conduz o leitor por uma viagem pela historia da ciencia, da astronomia e da evolucao da vida na Terra. O livro aborda estrelas, galaxias, exploracao espacial e o papel da curiosidade cientifica na preservacao da civilizacao.

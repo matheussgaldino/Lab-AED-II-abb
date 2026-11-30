@@ -1,0 +1,5 @@
+Titulo: Snow Crash
+Autor: Neal Stephenson
+Ano: 1992
+Genero: Cyberpunk
+Descricao: Em uma America fragmentada por corporacoes privadas, o entregador de pizza e espadachim samurai Hiro Protagonist investiga um virus digital e biologico chamado Snow Crash. A ameaca ataca tanto hackers dentro do Metaverso virtual quanto cerebros humanos no mundo real.

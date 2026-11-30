@@ -1,0 +1,5 @@
+Titulo: A Maquina do Tempo
+Autor: H.G. Wells
+Ano: 1895
+Genero: Ficcao Cientifica
+Descricao: Um cientista vitoriano constroi um dispositivo capaz de viajar pela quarta dimensao e avanca centenas de milhares de anos no futuro. Ele encontra a humanidade dividida entre os pacificos Eloi na superficie e os assustadores Morlocks que habitam o subsolo.

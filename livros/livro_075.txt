@@ -1,0 +1,5 @@
+Titulo: Moby Dick
+Autor: Herman Melville
+Ano: 1851
+Genero: Aventura Classica
+Descricao: O marinheiro Ishmael embarca no navio baleeiro Pequod comandado pelo obsessivo capitao Ahab, que perdeu uma perna para uma gigantesca baleia branca. A viagem pelos oceanos transforma-se em uma cacada implacavel marcada pela loucura e pela forca da natureza.

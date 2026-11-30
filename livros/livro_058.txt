@@ -1,0 +1,5 @@
+Titulo: O Codigo Da Vinci
+Autor: Dan Brown
+Ano: 2003
+Genero: Suspense
+Descricao: Apos o assassinato do curador do Museu do Louvre em Paris, o simbologista Robert Langdon e a criptologa Sophie Neveu seguem pistas ocultas nas obras de Leonardo da Vinci. Perseguidos pela policia e por uma sociedade secreta, eles buscam um segredo historico protegido ha seculos.

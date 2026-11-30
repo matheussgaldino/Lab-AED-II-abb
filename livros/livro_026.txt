@@ -1,0 +1,5 @@
+Titulo: Duna
+Autor: Frank Herbert
+Ano: 1965
+Genero: Ficcao Cientifica
+Descricao: No planeta desertico de Arrakis, unica fonte da valiosa especiaria melange que permite viagens espaciais, o jovem Paul Atreides enfrenta traicoes politicas e ecologicas. Entre vermes da areia gigantes, guerreiros do deserto e visoes profeticas, ele lidera uma revolucao contra o imperio galactico.

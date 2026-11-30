@@ -1,0 +1,5 @@
+Titulo: Os Tres Mosqueteiros
+Autor: Alexandre Dumas
+Ano: 1844
+Genero: Aventura Historica
+Descricao: O jovem gascao D'Artagnan viaja a cavalo ate Paris com o sonho de integrar a guarda dos mosqueteiros do rei Luis XIII. Ao lado dos inseparaveis Athos, Porthos e Aramis, ele participa de duelos de espada, conspiracoes politicas contra o Cardeal Richelieu e missoes secretas.

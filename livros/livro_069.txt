@@ -1,0 +1,5 @@
+Titulo: O Chamado de Cthulhu
+Autor: H.P. Lovecraft
+Ano: 1928
+Genero: Terror Cosmico
+Descricao: Ao organizar as anotacoes de seu tio-avô falecido, um investigador descobre relatos sobre um culto secreto dedicado a entidades cosmicas adormecidas nas profundezas do oceano. A busca pela verdade revela horrores antigos que desafiam a sanidade humana.

@@ -1,0 +1,5 @@
+Titulo: It: A Coisa
+Autor: Stephen King
+Ano: 1986
+Genero: Terror
+Descricao: Na cidade ficticia de Derry, no Maine, sete criancas marginalizadas unem-se para enfrentar uma entidade maligna ancestral que assume a forma dos piores medos de suas vitimas, frequentemente aparecendo como o palhaco Pennywise. Vinte e sete anos depois, ja adultos, eles retornam para cumprir um juramento.
