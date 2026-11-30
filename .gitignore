@@ -1,0 +1,7 @@
+# Executáveis e arquivos de compilação
+*.exe
+*.o
+*.out
+
+# Configurações locais do editor
+.vscode/
