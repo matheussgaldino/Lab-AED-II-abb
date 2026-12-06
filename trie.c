@@ -12,10 +12,16 @@ NoTrie* criarNoTrie(void) {
         no->filhos[i] = NULL;
     }
     no->ehFimDePalavra = 0;
+    no->docs = NULL;   // Semana 2: ainda nenhum documento
     return no;
 }
 
-void inserirPalavra(NoTrie* raiz, const char* palavra) {
+/*
+ * Semana 2: agora recebe o doc_id do arquivo que esta sendo lido.
+ * No ultimo caractere, registra o documento na ABB da palavra
+ * (se o doc ja estava la, a ABB so aumenta a frequencia).
+ */
+void inserirPalavra(NoTrie* raiz, const char* palavra, int doc_id) {
     if (raiz == NULL || palavra == NULL || palavra[0] == '\0') return;
 
     NoTrie* atual = raiz;
@@ -28,6 +34,7 @@ void inserirPalavra(NoTrie* raiz, const char* palavra) {
         atual = atual->filhos[idx];
     }
     atual->ehFimDePalavra = 1;
+    atual->docs = inserirDocumento(atual->docs, doc_id);
 }
 
 NoTrie* buscarPrefixo(NoTrie* raiz, const char* prefixo) {
@@ -73,5 +80,6 @@ void liberarTrie(NoTrie* raiz) {
     for (int i = 0; i < TAM_ALFABETO; i++) {
         liberarTrie(raiz->filhos[i]);
     }
+    liberarABB(raiz->docs);   // Semana 2: libera a ABB da palavra antes do no
     free(raiz);
 }
