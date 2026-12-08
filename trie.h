@@ -18,4 +18,6 @@ NoTrie* buscarPrefixo(NoTrie* raiz, const char* prefixo);
 void sugerirAutocomplete(NoTrie* noPrefixo, char* buffer, int nivel, int* contador);
 void liberarTrie(NoTrie* raiz);
 
+int contarPalavrasUnicas(NoTrie* raiz);
+
 #endif

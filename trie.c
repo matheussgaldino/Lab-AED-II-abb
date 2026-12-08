@@ -83,3 +83,12 @@ void liberarTrie(NoTrie* raiz) {
     liberarABB(raiz->docs);   // Semana 2: libera a ABB da palavra antes do no
     free(raiz);
 }
+
+int contarPalavrasUnicas(NoTrie* raiz) {
+    if (raiz == NULL) return 0;
+    int total = raiz->ehFimDePalavra ? 1 : 0;
+    for (int i = 0; i < TAM_ALFABETO; i++) {
+        total += contarPalavrasUnicas(raiz->filhos[i]);
+    }
+    return total;
+}
